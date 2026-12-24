@@ -1,0 +1,21 @@
+---
+layout: home
+---
+
+<div class="container py-4">
+  <h1 class="display-4">{{ page.title }}</h1>
+  <p class="text-muted mb-4">
+    {{ page.company }}
+    {%- if page.startDate -%}
+      &middot; {{ page.startDate | date: "%b %Y" }}
+      {%- if page.endDate -%}
+        {%- if page.endDate == "Present" -%}
+          &ndash; Present
+        {%- else -%}
+          &ndash; {{ page.endDate | date: "%b %Y" }}
+        {%- endif -%}
+      {%- endif -%}
+    {%- endif -%}
+  </p>
+  {{ content }}
+</div>
