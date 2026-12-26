@@ -7,8 +7,8 @@
     {% endif %}
     <div class="{% if include.page.image %}col-sm-6 col-md-8{% else %}col-12{% endif %}">
       <div class="card-body">
-        <h5 class="card-title">{{ include.page.title }}{% if include.page.startDate %} <small class="text-muted float-end">{% if include.page.endDate == "Present" %}{{ include.page.startDate | date: "%b %Y" }} &ndash; Present{% else %}{{ include.page.startDate | date: "%b %Y" }} &ndash; {{ include.page.endDate | date: "%b %Y" }}{% endif %}</small>{% endif %}</h5>
-        <h6 class="card-subtitle mb-2 text-muted">{{ include.page.company }}</h6>
+        <h5 class="card-title">{{ include.page.title }}{% if include.page.dateRange or include.page.startDate %} <small class="text-muted float-end">{% if include.page.dateRange %}{{ include.page.dateRange }}{% else %}{% if include.page.endDate == "Present" %}{{ include.page.startDate | date: "%b %Y" }} &ndash; Present{% else %}{{ include.page.startDate | date: "%b %Y" }} &ndash; {{ include.page.endDate | date: "%b %Y" }}{% endif %}{% endif %}</small>{% endif %}</h5>
+        <h6 class="card-subtitle mb-2 text-muted">{{ include.page.company }}{% if include.page.location %} &middot; {{ include.page.location }}{% endif %}</h6>
         <p class="card-text">{{ include.page.summary }}</p>
         <p>
           {% for label in include.page.labels %}
