@@ -16,12 +16,12 @@ labels:
 summary: "Mitigated BRICKSTORM malware risk by deploying air-gapped OpenShift on VMware ESXi, and authored 70+ documentation pages for air-gapped environments."
 ---
 
-I interned as a software engineer at Northrop Grumman, working across virtualized and air-gapped server infrastructure:
+- Deployed air-gapped OpenShift clusters across VMware ESXi servers to support migrating off VMware following the BRICKSTORM malware vulnerability.
 
-- Mitigated BRICKSTORM malware by deploying air-gapped OpenShift on VMware ESXi within a complex, poorly documented server environment.
-- Resolved storage constraints on VMware ESXi servers by reconfiguring NetApp ONTAP NFS datastores.
-- Restored connectivity to 3 offline ESXi hosts following network outages by reconfiguring VLANs, subnets, and firewalls via ESXi DCUI and KVM.
-- Established image distribution using Quay and Podman to enable off-grid container deployments without external registry dependencies.
-- Authored 70+ documentation pages for air-gapped environments, accelerating team onboarding and ensuring 100% process reproducibility.
+- Restored connectivity to 3 offline ESXi hosts after a lab power outage by reconfiguring IPs, subnets, VLANs, and Linux firewalls through ESXi DCUI and KVM.
+
+- Configured vCenter, manual DNS records, a local Quay image registry with Podman and OpenSSL, and NetApp ONTAP NFS storage to run off-grid deployments on Red Hat VMs.
+
+- Documented over 70 pages of guides covering vCenter, OpenShift, storage setup, and lab networking for easy replication, rebooting, and debugging.
 
 **Skills:** Linux, DHCP, Red Hat, ESXi, VMware, vCenter, OpenShift, Quay, Podman, DNSmasq, VLAN tagging, Subnetting, Containers, Agile development
