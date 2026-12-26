@@ -4,7 +4,7 @@ type: project
 image: img/manoamatch/manoamatch.png
 title: "Manoa Roomie Match: A Full Stack web application"
 date: 2025
-published: true
+published: false
 labels:
   - TypeScript
   - Prisma ORM

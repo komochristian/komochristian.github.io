@@ -4,7 +4,7 @@ type: project
 image: img/pressure_sens_schem.jpg
 title: "Vacuum Pressure Sensor"
 date: 2024
-published: true
+published: false
 labels:
   - Sensors
   - Arduino
