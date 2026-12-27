@@ -34,7 +34,7 @@
       "institution": "University of Hawaii at Manoa",
       "area": "Computer Engineering",
       "studyType": "B.S.",
-      "gpa": "3.8",
+      "gpa": "3.76",
       "startDate": "2023-08-21",
       "endDate": "2027-12",
       "dateRange": "Expected Dec 2027",
@@ -63,16 +63,29 @@
       "company": "Booz Allen Hamilton",
       "position": "Machine Learning / AI Engineer Intern",
       "website": "",
-      "startDate": "2026-01-15",
-      "endDate": "Present",
-      "dateRange": "January 2026 - April 2026, October 2026 - Present",
+      "startDate": "2026-10-26",
+      "endDate": "2026-12-11",
+      "dateRange": "October 2026 - December 2026",
+      "summary": "",
+      "highlights": [
+        "Built a FastMCP server integrating local LLM tool calling with AFSIM for dynamic drone warfare simulations.",
+        "Engineered AFSIM simulation abstractions to minimize agent hallucinations while maximizing the agent's world-state context.",
+        "Benchmarked multi- vs. single-agent systems, proving superior single-agent reliability to guide architecture."
+      ],
+      "keywords": [ "Python", "MCP", "Multi-Agent Systems", "LLM Evaluation", "AFSIM", "Modeling and Simulation" ]
+    },
+    {
+      "company": "Booz Allen Hamilton",
+      "position": "Machine Learning / AI Engineer Intern",
+      "website": "",
+      "startDate": "2026-01-26",
+      "endDate": "2026-04-03",
+      "dateRange": "January 2026 - April 2026",
       "summary": "",
       "highlights": [
         "Optimized and engineered a robotic reinforcement learning model for autonomous object avoidance and searching in dynamic environments.",
         "Integrated simulated sensor data into the reward and observation algorithm of the model, enabling the robot to efficiently complete its search task.",
-        "Optimized training by decreasing model training time by 38% through tuning hyperparameters of a PPO-based model.",
-        "Created a FastMCP server integrating local LLM tool calling with AFSIM for dynamic drone warfare simulations.",
-        "Benchmarked multi- vs. single-agent systems, proving superior single-agent reliability to guide architecture."
+        "Optimized training by decreasing model training time by 38% through tuning hyperparameters of a PPO-based model."
       ],
       "keywords": [ "Python", "FastMCP", "Multi-Agent Harness", "Torch", "Isaac Lab", "Isaac Sim", "Reinforcement Learning", "Machine Learning", "Robotics", "Autonomous systems" ]
     },
@@ -113,16 +126,6 @@
       "dateRange": "July 2024 - Present",
       "summary": "Recognized in a physics research paper and at the 2025 International Particle Accelerator Conference for developing a backend simulation library; later expanded the project into a full-stack web application by building the frontend interface and REST API to support particle physics research at UH Manoa.",
       "keywords": [ "Python", "React", "JavaScript", "Docker", "FAST API", "OOP", "NumPy" ]
-    },
-    {
-      "position": "Web Application Group Project for Class",
-      "project": "Manoa Roomie App",
-      "website": "https://manoa-roomie-match.github.io/",
-      "startDate": "2025-11-01",
-      "endDate": "2025-12-31",
-      "dateRange": "November 2025 - December 2025",
-      "summary": "Co-built and deployed a full-stack UH Manoa roommate-finder app, implementing the PostgreSQL/Prisma schema and React/Next.js UI with ESLint.",
-      "keywords": [ "TypeScript", "Nextjs", "ESLint", "Prisma ORM", "PostgreSQL", "React" ]
     }
   ],
   "volunteer": [
