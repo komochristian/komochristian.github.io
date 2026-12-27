@@ -17,12 +17,18 @@ labels:
 summary: "Developed Python libraries to process and transform complex physics datasets and engineered web application interfaces with FastAPI and React."
 ---
 
-I work with the Physics and Astronomy Department at the University of Hawaii at Manoa, advancing particle research by architecting web applications and other software systems.
+- Developed an extensible Python library with plugin classes and Matplotlib to simulate and visualize beam dynamics, supporting 2 IPAC conference papers (one as co-author) for the physics department.
 
-- Developed Python libraries to process and transform complex physics datasets, co-authoring 2 peer-reviewed academic conference papers.
-- Engineered microservices and web application interfaces using Python, FastAPI, and React to deliver web-application based data visualization tools.
-- Designed and deployed modular environment architectures to standardize ML model training, evaluation, and algorithmic experimentation.
+- Built numerical and algebraic optimization modules with SciPy and SymPy to solve complex accelerator equations and converge on physical parameters.
+
+- Bridged the simulation library with a React frontend and FastAPI microservice packaged in Docker Compose to create a no-code interface for students to explore simulations.
+
+- Designing a modular reinforcement learning environment with Gymnasium and PyTorch to standardize training and evaluation for models tuning beamlines within a set time limit.
 
 **Skills:** Python, FastAPI, React, UI design, OOP, Arduino, Docker, Gymnasium
 
-Read more about the simulator I built there on the [Free Electron Laser Simulator](/projects/felsim.html) project page.
+Read more about the simulator I built there on the [Free Electron Laser Simulator](/projects/felsim.html) project page. 
+
+Check out the research papers utilizing my software libraries:
+[DETERMINISTIC METHODS AND BAYESIAN OPTIMIZATION ALGORITHMS APPLIED TO THE UH MĀNOA LINAC] (https://indico.jacow.org/event/95/contributions/13637/attachments/1630/6975/MOP6318_edited_version.pdf)
+[RECOMMISSIONING OF THE UNIVERSITY OF HAWAI‘I LINAC AND FREE ELECTRON LASER] (https://inspirehep.net/files/b2359367d209f676298e8313f639dc72)
