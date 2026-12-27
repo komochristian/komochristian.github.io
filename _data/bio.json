@@ -1,16 +1,16 @@
 {
   "basics": {
     "name": "Christian Komo",
-    "label": "Student",
+    "label": "Software Engineer",
     "picture": "https://github.com/komochristian.png",
     "email": "komochristian@gmail.com",
-    "phone": "808-633-2063",
+    "phone": "(808) 633-2063",
     "website": "https://komochristian.github.io",
-    "summary": "I am studying for a B.S. in Computer Engineering at the University of Hawaii at Manoa. I expect to graduate in Fall 2027 and pursue a career in software and/or embedded engineering",
+    "summary": "Software engineer with experience across reinforcement learning, LLM agents, computer vision, and backend engineering.",
     "location": { "address": "", "postalCode": "96825", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
     "profiles": [
       { "network": "github", "username": "komochristian", "url": "http://github.com/komochristian" },
-      { "network": "linkedin", "username": "Christian Komo", "url": "http://linkedin.com/in/christian-komo" },
+      { "network": "linkedin", "username": "Christian Komo", "url": "http://linkedin.com/in/christian-komo" }
     ]
   },
   "interests": [
@@ -22,99 +22,130 @@
   ],
   "skills": [
     {
-      "name": "Languages and Frameworks",
-      "keywords": [ "C", "C++", "Java", "Javascript", "Python", "React", "Arduino", "TypeScript", "Bootstrap", "Next.js", ]
-    },
-    {
-      "name": "Toolsets/OS",
-      "keywords": [ "MacOS", "Linux", "Git/GitHub", "Makefile", "Docker", "VSCode", "REST api", "Prisma ORM", "Postgresql", "ESLint", "Jester", ]
+      "name": "Technical",
+      "keywords": [ "Python", "JavaScript", "Git", "Github", "Docker", "REST API", "Unix/Linux", "FastMCP", "NumPy", "PyTorch", "C/C++", "Machine Learning", "React", "Nextjs", "Isaac Lab" ]
     }
+  ],
+  "certifications": [
+    "Active Top Secret (TS) Clearance"
   ],
   "education": [
     {
-      "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Computer Engineering (expected Fall, 2027)",
+      "institution": "University of Hawaii at Manoa",
+      "area": "Computer Engineering",
       "studyType": "B.S.",
+      "gpa": "3.8",
       "startDate": "2023-08-21",
-      "endDate": "Present",
-      "courses": [ "Object-Oriented Programming", "Software Engineering", "Digital Design", "Discrete Math", "Program Structure",
-      ]
+      "endDate": "2027-12",
+      "dateRange": "Expected Dec 2027",
+      "courses": [ "Object-Oriented Programming", "Software Engineering", "Digital Design", "Discrete Math", "Program Structure" ]
     }
   ],
   "work": [
+    {
+      "company": "Northrop Grumman",
+      "position": "Software Engineer Intern",
+      "website": "",
+      "startDate": "2026-06-01",
+      "endDate": "2026-08-31",
+      "dateRange": "June 2026 - August 2026",
+      "summary": "",
+      "highlights": [
+        "Mitigated BRICKSTORM malware by deploying air-gapped OpenShift on VMware ESXi within a complex, poorly documented server environment.",
+        "Resolved storage constraints on VMware ESXi servers by reconfiguring NetApp ONTAP NFS datastores.",
+        "Restored connectivity to 3 offline ESXi hosts following network outages by reconfiguring VLANs, subnets, and firewalls via ESXi DCUI and KVM.",
+        "Established image distribution using Quay and Podman to enable off-grid container deployments without external registry dependencies.",
+        "Authored 70+ documentation pages for air-gapped environments, accelerating team onboarding and ensuring 100% process reproducibility."
+      ],
+      "keywords": [ "Linux", "DHCP", "Red Hat", "ESXi", "VMware", "vCenter", "OpenShift", "Quay", "Podman", "DNSmasq", "VLAN tagging", "Subnetting", "Containers", "Agile development" ]
+    },
+    {
+      "company": "Booz Allen Hamilton",
+      "position": "Machine Learning / AI Engineer Intern",
+      "website": "",
+      "startDate": "2026-01-15",
+      "endDate": "Present",
+      "dateRange": "January 2026 - April 2026, October 2026 - Present",
+      "summary": "",
+      "highlights": [
+        "Optimized and engineered a robotic reinforcement learning model for autonomous object avoidance and searching in dynamic environments.",
+        "Integrated simulated sensor data into the reward and observation algorithm of the model, enabling the robot to efficiently complete its search task.",
+        "Optimized training by decreasing model training time by 38% through tuning hyperparameters of a PPO-based model.",
+        "Created a FastMCP server integrating local LLM tool calling with AFSIM for dynamic drone warfare simulations.",
+        "Benchmarked multi- vs. single-agent systems, proving superior single-agent reliability to guide architecture."
+      ],
+      "keywords": [ "Python", "FastMCP", "Multi-Agent Harness", "Torch", "Isaac Lab", "Isaac Sim", "Reinforcement Learning", "Machine Learning", "Robotics", "Autonomous systems" ]
+    },
     {
       "company": "University of Hawaii at Manoa Physics and Astronomy Department",
       "position": "Lab Technician / Software Developer",
       "website": "",
       "startDate": "2024-05-30",
       "endDate": "Present",
-      "summary": "Advancing particle research by architecting web applications and other software systems",
+      "dateRange": "May 2024 - Present",
+      "summary": "",
       "highlights": [
-        "Developed frontend and REST API for a web application simulator supporting particle physics research at the University of Hawaii.",
-        "Credited with development of simulation software in research papers and conferences",
-        "Designed and engineered other electronic hardware and software systems for sensors and data monitoring"
-      ]
+        "Developed Python libraries to process and transform complex physics datasets, co-authoring 2 peer-reviewed academic conference papers.",
+        "Engineered microservices and web application interfaces using Python, FastAPI, and React to deliver web-application based data visualization tools.",
+        "Designed and deployed modular environment architectures to standardize ML model training, evaluation, and algorithmic experimentation."
+      ],
+      "keywords": [ "Python", "FASTAPI", "React", "UI design", "OOP", "Arduino", "Docker", "Gymnasium" ]
+    }
+  ],
+  "projects": [
+    {
+      "position": "Computer Vision Pipeline and Robotics Engineer",
+      "organization": "Team AINA",
+      "website": "",
+      "startDate": "2025-01-22",
+      "endDate": "Present",
+      "dateRange": "January 2025 - Present",
+      "summary": "Placed 2nd out of 36 colleges in the 2025 Farm Robotics Challenge. Guided computer vision data pipeline development by researching object detection models, processing agricultural image data, and analyzing model accuracy and precision using statistical methods. Lead PID control efforts for robotic arm.",
+      "keywords": [ "Object detection", "computer vision", "Python", "Roboflow", "OpenCV", "Arduino", "PID" ]
     },
     {
-      "company": "Keiki Coders",
-      "position": "After-School Teacher",
-      "website": "http://www.keikicoders.com",
-      "startDate": "2023-10-18",
+      "position": "Web App Developer",
+      "organization": "UH Manoa's Physics and Astronomy Department",
+      "project": "Free Electron Laser Simulator and Optimizer Software Web Application",
+      "website": "https://github.com/komochristian/FELsim",
+      "startDate": "2024-07-01",
       "endDate": "Present",
-      "summary": "Taught computer science to 70+ students in grades 1-6 across multiple schools in Oahu, introducing them to computational thinking.",
-      "highlights": [
-        "Taught computational thinking using Python and block-based programming.",
-        "Introduced students to coding concepts and problem-solving skills.",
-        "Fostered a positive and engaging learning environment for young students."
-      ]
+      "dateRange": "July 2024 - Present",
+      "summary": "Recognized in a physics research paper and at the 2025 International Particle Accelerator Conference for developing a backend simulation library; later expanded the project into a full-stack web application by building the frontend interface and REST API to support particle physics research at UH Manoa.",
+      "keywords": [ "Python", "React", "JavaScript", "Docker", "FAST API", "OOP", "NumPy" ]
+    },
+    {
+      "position": "Web Application Group Project for Class",
+      "project": "Manoa Roomie App",
+      "website": "https://manoa-roomie-match.github.io/",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-31",
+      "dateRange": "November 2025 - December 2025",
+      "summary": "Co-built and deployed a full-stack UH Manoa roommate-finder app, implementing the PostgreSQL/Prisma schema and React/Next.js UI with ESLint.",
+      "keywords": [ "TypeScript", "Nextjs", "ESLint", "Prisma ORM", "PostgreSQL", "React" ]
     }
   ],
   "volunteer": [
     {
-      "organization": "Aina Robotics",
-      "website": "",
-      "position": "Startup Cofounder",
-      "startDate": "2025-05-01",
-      "endDate": "Present",
-      "summary": "Co-founded a robotics startup focused on agricultural tech, particularly in teleoperations and data collection on farms.",
-      "highlights": [
-        "Developed business model and pitched startup idea to venture capitalists at Agtech Expo.",
-        "Collaborated with industry leaders to develop MVP.",
-        "Invited to Plug and Play accelerator in Silicon Valley to pitch our agricultural tech-based startup idea."
-      ]
-    },
-    {
-      "organization": "Aina Robotics (Farm Robotics Challenge)",
-      "website": "https://www.farmroboticschallenge.ai/",
-      "position": "Computer Vision Team Member",
-      "startDate": "2025-01-22",
-      "endDate": "Present",
-      "summary": "Collaborated with team members to process agricultural image data and run object detection models to optimize farm robotics.",
-      "highlights": [
-        "Won 2nd place overall in the 2025 Farm Robotics Challenge, competing against 36 colleges.",
-        "Worked with team to process agricultural image data and run object detection models.",
-        "Analyzed model accuracy and precision with statistical measures."
-      ]
-    },
-    {
-      "organization": "Association for Computing Machinery (ACM)",
+      "organization": "Association for Computing Machinery (ACM) Leadership Board",
       "website": "http://www.acm.org",
-      "position": "Event Coordinator",
-      "startDate": "2025-02-10",
-      "endDate": "Present",
-      "summary": "Led event planning and organized student activities to boost ACM membership and engagement.",
+      "position": "Operations Director",
+      "startDate": "2025-01-15",
+      "endDate": "2026-12-31",
+      "dateRange": "January 2025 - December 2026",
+      "summary": "",
       "highlights": [
-        "Planned and promoted ACM student events, including career fairs and club meetings.",
-        "Boosted club membership through strategic event coordination."
+        "Increased club engagement (500+ attendees across 3 semesters) by planning and organizing ACM student events (career fairs, introductory meetings).",
+        "Directed 2 semesters of a mentorship program with 25+ mentor-mentee pairs. Organized professional development workshops and networking events."
       ]
     }
   ],
   "awards": [
     {
-      "title": "Mānoa Academic Merit Scholarship",
-      "date": "2023-Present",
-      "awarder": "University of Hawaii at Mānoa",
-      "summary": "Awarded to first-year degree-seeking students based on high school academic performance and GPA. This scholarship supports students’ enrollment for up to four years and ranges from $2,000 to $4,000 per academic year."
+      "title": "Productivity Award (2nd place)",
+      "date": "May 2025",
+      "awarder": "Farm Robotics Challenge",
+      "summary": ""
     }
   ],
   "references": [
