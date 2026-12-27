@@ -30,5 +30,7 @@ summary: "Developed Python libraries to process and transform complex physics da
 Read more about the simulator I built there on the [Free Electron Laser Simulator](/projects/felsim.html) project page. 
 
 Check out the research papers utilizing my software libraries:
+
 [DETERMINISTIC METHODS AND BAYESIAN OPTIMIZATION ALGORITHMS APPLIED TO THE UH MĀNOA LINAC](https://indico.jacow.org/event/95/contributions/13637/attachments/1630/6975/MOP6318_edited_version.pdf)
+
 [RECOMMISSIONING OF THE UNIVERSITY OF HAWAI‘I LINAC AND FREE ELECTRON LASER](https://inspirehep.net/files/b2359367d209f676298e8313f639dc72)
